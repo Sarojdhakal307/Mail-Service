@@ -436,6 +436,11 @@ SMTP_FROM=no-reply@example.com
 | `body` | Yes | Email body/content |
 | `meta` | No | Object used for template replacement such as `{"name": ["Alice"]}` |
 
+## Author
+
+Created by [Saroj Dhakal](https://www.sarojdhakal.com), a full stack developer in Kathmandu, Nepal.
+Read [how it was built](https://www.sarojdhakal.com/projects/mail-service).
+
 ## License
 
 [MIT](LICENSE) © 2026 Saroj Dhakal ([@sarojdhakal307](https://github.com/sarojdhakal307))
